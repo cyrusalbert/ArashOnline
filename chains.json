@@ -1,6 +1,6 @@
 [
   {
-    "remarks": "🇦🇺 | 84.17.41.2:18000 265ms n/a",
+    "remarks": "🇺🇸 | 37.19.198.243:443 54ms 87.0Mbps",
     "log": {
       "loglevel": "warning"
     },
@@ -38,30 +38,23 @@
     ],
     "outbounds": [
       {
-        "protocol": "vmess",
+        "protocol": "shadowsocks",
         "settings": {
-          "vnext": [
+          "servers": [
             {
-              "address": "84.17.41.2",
-              "port": 18000,
-              "users": [
-                {
-                  "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-                  "alterId": 0,
-                  "security": "none"
-                }
-              ]
+              "address": "37.19.198.243",
+              "port": 443,
+              "method": "aes-128-gcm",
+              "password": "shadowsocks"
             }
           ]
         },
+        "tag": "proxy",
         "streamSettings": {
-          "network": "tcp",
-          "security": "none",
           "sockopt": {
             "dialerProxy": "entry"
           }
-        },
-        "tag": "proxy"
+        }
       },
       {
         "protocol": "shadowsocks",
@@ -94,7 +87,7 @@
     }
   },
   {
-    "remarks": "🇦🇺 | 84.17.41.2:18000 265ms n/a",
+    "remarks": "🇺🇸 | 37.19.198.160:443 54ms 146.8Mbps",
     "log": {
       "loglevel": "warning"
     },
@@ -132,30 +125,23 @@
     ],
     "outbounds": [
       {
-        "protocol": "vmess",
+        "protocol": "shadowsocks",
         "settings": {
-          "vnext": [
+          "servers": [
             {
-              "address": "84.17.41.2",
-              "port": 18000,
-              "users": [
-                {
-                  "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
+              "address": "37.19.198.160",
+              "port": 443,
+              "method": "aes-128-gcm",
+              "password": "shadowsocks"
             }
           ]
         },
+        "tag": "proxy",
         "streamSettings": {
-          "network": "tcp",
-          "security": "none",
           "sockopt": {
             "dialerProxy": "entry"
           }
-        },
-        "tag": "proxy"
+        }
       },
       {
         "protocol": "vmess",
@@ -197,7 +183,7 @@
     }
   },
   {
-    "remarks": "🇨🇦 | 149.22.95.183:443 274ms n/a",
+    "remarks": "🇺🇸 | 185.230.230.18:19999 88ms 136.9Mbps",
     "log": {
       "loglevel": "warning"
     },
@@ -239,10 +225,10 @@
         "settings": {
           "servers": [
             {
-              "address": "149.22.95.183",
-              "port": 443,
-              "method": "aes-128-gcm",
-              "password": "shadowsocks"
+              "address": "185.230.230.18",
+              "port": 19999,
+              "method": "aes-256-gcm",
+              "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
             }
           ]
         },
@@ -264,7 +250,7 @@
                 {
                   "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
                   "alterId": 0,
-                  "security": "auto"
+                  "security": "aes-128-gcm"
                 }
               ]
             }
@@ -293,7 +279,7 @@
     }
   },
   {
-    "remarks": "🇺🇸 | 15.204.97.206:23576 978ms n/a",
+    "remarks": "🇺🇸 | 45.86.51.18:19999 405ms 18.8Mbps",
     "log": {
       "loglevel": "warning"
     },
@@ -331,37 +317,23 @@
     ],
     "outbounds": [
       {
-        "protocol": "vless",
+        "protocol": "shadowsocks",
         "settings": {
-          "vnext": [
+          "servers": [
             {
-              "address": "ww13.levikogjgfdd.ir",
-              "port": 23576,
-              "users": [
-                {
-                  "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
+              "address": "45.86.51.18",
+              "port": 19999,
+              "method": "aes-256-gcm",
+              "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
             }
           ]
         },
+        "tag": "proxy",
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "fuck.rkn",
-            "fingerprint": "random",
-            "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-            "shortId": "",
-            "spiderX": ""
-          },
           "sockopt": {
             "dialerProxy": "entry"
           }
-        },
-        "tag": "proxy"
+        }
       },
       {
         "protocol": "shadowsocks",
