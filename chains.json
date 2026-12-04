@@ -1,6 +1,109 @@
 [
   {
-    "remarks": "🇺🇸 | 185.230.230.18:19999 121ms 118.1Mbps",
+    "remarks": "🇨🇦 | 23.162.200.198:18000 165ms 10.5Mbps",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "1.1.1.1",
+        "8.8.8.8"
+      ]
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls"
+          ]
+        }
+      },
+      {
+        "tag": "http",
+        "listen": "127.0.0.1",
+        "port": 10809,
+        "protocol": "http",
+        "settings": {}
+      }
+    ],
+    "outbounds": [
+      {
+        "protocol": "vmess",
+        "settings": {
+          "vnext": [
+            {
+              "address": "23.162.200.198",
+              "port": 18000,
+              "users": [
+                {
+                  "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "none",
+          "sockopt": {
+            "dialerProxy": "entry"
+          }
+        },
+        "tag": "proxy"
+      },
+      {
+        "protocol": "vmess",
+        "settings": {
+          "vnext": [
+            {
+              "address": "67.220.85.46",
+              "port": 18000,
+              "users": [
+                {
+                  "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+                  "alterId": 0,
+                  "security": "aes-128-gcm"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "none"
+        },
+        "tag": "entry"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom",
+        "settings": {}
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole",
+        "settings": {}
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": []
+    }
+  },
+  {
+    "remarks": "🇺🇸 | 185.230.230.18:19999 178ms 197.0Mbps",
     "log": {
       "loglevel": "warning"
     },
@@ -96,7 +199,7 @@
     }
   },
   {
-    "remarks": "🇺🇸 | 45.86.51.18:19999 124ms 92.0Mbps",
+    "remarks": "🇺🇸 | 45.86.51.18:19999 180ms 201.9Mbps",
     "log": {
       "loglevel": "warning"
     },
@@ -192,7 +295,7 @@
     }
   },
   {
-    "remarks": "🇺🇸 | 193.151.160.18:19999 504ms 140.8Mbps",
+    "remarks": "🇺🇸 | 193.151.160.18:19999 657ms 88.9Mbps",
     "log": {
       "loglevel": "warning"
     },
