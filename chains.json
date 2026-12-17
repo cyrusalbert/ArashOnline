@@ -1,6 +1,6 @@
 [
   {
-    "remarks": "🇺🇸 | 45.86.51.18:19999 182ms 81.4Mbps",
+    "remarks": "🇺🇸 | 45.86.51.18:19999 123ms 84.1Mbps",
     "log": {
       "loglevel": "warning"
     },
@@ -96,7 +96,7 @@
     }
   },
   {
-    "remarks": "🇺🇸 | 193.151.160.18:19999 244ms 45.7Mbps",
+    "remarks": "🇺🇸 | 185.230.230.18:19999 125ms n/a",
     "log": {
       "loglevel": "warning"
     },
@@ -138,7 +138,7 @@
         "settings": {
           "servers": [
             {
-              "address": "193.151.160.18",
+              "address": "185.230.230.18",
               "port": 19999,
               "method": "aes-256-gcm",
               "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -192,7 +192,7 @@
     }
   },
   {
-    "remarks": "🇺🇸 | 95.215.201.18:19999 264ms 140.7Mbps",
+    "remarks": "🇺🇸 | 95.215.201.18:19999 208ms 128.6Mbps",
     "log": {
       "loglevel": "warning"
     },
@@ -288,7 +288,7 @@
     }
   },
   {
-    "remarks": "🇺🇸 | 173.244.56.9:443 844ms 120.1Mbps",
+    "remarks": "🇺🇸 | 193.151.160.9:19999 468ms 151.7Mbps",
     "log": {
       "loglevel": "warning"
     },
@@ -330,10 +330,10 @@
         "settings": {
           "servers": [
             {
-              "address": "173.244.56.9",
-              "port": 443,
-              "method": "aes-128-gcm",
-              "password": "shadowsocks"
+              "address": "193.151.160.9",
+              "port": 19999,
+              "method": "aes-256-gcm",
+              "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
             }
           ]
         },
